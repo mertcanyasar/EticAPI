@@ -1,0 +1,15 @@
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\bin\Debug\net8.0\ETicaretAPI.Application.deps.json
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\bin\Debug\net8.0\ETicaretAPI.Application.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\bin\Debug\net8.0\ETicaretAPI.Application.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\bin\Debug\net8.0\EticaretAPI.Domain.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\bin\Debug\net8.0\EticaretAPI.Domain.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.csproj.AssemblyReference.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.AssemblyInfoInputs.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.AssemblyInfo.cs
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaret.BBAD6852.Up2Date
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\refint\ETicaretAPI.Application.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ETicaretAPI.Application.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\ETicaretAPI.Application\obj\Debug\net8.0\ref\ETicaretAPI.Application.dll

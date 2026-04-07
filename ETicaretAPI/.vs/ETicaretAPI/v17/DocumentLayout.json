@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\infrastructure\\eticaretapi.persistence\\contexts\\eticaretapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|solutionrelative:infrastructure\\eticaretapi.persistence\\contexts\\eticaretapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\infrastructure\\eticaretapi.persistence\\eticaretapi.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|solutionrelative:infrastructure\\eticaretapi.persistence\\eticaretapi.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C505757B-EC51-4B3A-B925-96ED292B81FF}|Presentation\\ETicaretAPI.API\\ETicaretAPI.API.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\presentation\\eticaretapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C505757B-EC51-4B3A-B925-96ED292B81FF}|Presentation\\ETicaretAPI.API\\ETicaretAPI.API.csproj|solutionrelative:presentation\\eticaretapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\infrastructure\\eticaretapi.persistence\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|solutionrelative:infrastructure\\eticaretapi.persistence\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7CAB20-00EC-4BF9-9A56-5638EF089432}|Core\\EticaretAPI\\EticaretAPI.Domain.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\core\\eticaretapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7CAB20-00EC-4BF9-9A56-5638EF089432}|Core\\EticaretAPI\\EticaretAPI.Domain.csproj|solutionrelative:core\\eticaretapi\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C505757B-EC51-4B3A-B925-96ED292B81FF}|Presentation\\ETicaretAPI.API\\ETicaretAPI.API.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\presentation\\eticaretapi.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C505757B-EC51-4B3A-B925-96ED292B81FF}|Presentation\\ETicaretAPI.API\\ETicaretAPI.API.csproj|solutionrelative:presentation\\eticaretapi.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}|Core\\ETicaretAPI.Application\\ETicaretAPI.Application.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\core\\eticaretapi.application\\viewmodels\\products\\vm_update_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}|Core\\ETicaretAPI.Application\\ETicaretAPI.Application.csproj|solutionrelative:core\\eticaretapi.application\\viewmodels\\products\\vm_update_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}|Core\\ETicaretAPI.Application\\ETicaretAPI.Application.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\core\\eticaretapi.application\\viewmodels\\products\\vm_create_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}|Core\\ETicaretAPI.Application\\ETicaretAPI.Application.csproj|solutionrelative:core\\eticaretapi.application\\viewmodels\\products\\vm_create_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155329_mig_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155329_mig_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7CAB20-00EC-4BF9-9A56-5638EF089432}|Core\\EticaretAPI\\EticaretAPI.Domain.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\core\\eticaretapi\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7CAB20-00EC-4BF9-9A56-5638EF089432}|Core\\EticaretAPI\\EticaretAPI.Domain.csproj|solutionrelative:core\\eticaretapi\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE7CAB20-00EC-4BF9-9A56-5638EF089432}|Core\\EticaretAPI\\EticaretAPI.Domain.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\core\\eticaretapi\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE7CAB20-00EC-4BF9-9A56-5638EF089432}|Core\\EticaretAPI\\EticaretAPI.Domain.csproj|solutionrelative:core\\eticaretapi\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}|Core\\ETicaretAPI.Application\\ETicaretAPI.Application.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\core\\eticaretapi.application\\repositories\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}|Core\\ETicaretAPI.Application\\ETicaretAPI.Application.csproj|solutionrelative:core\\eticaretapi.application\\repositories\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|c:\\users\\canya\\onedrive\\masa\u00FCst\u00FC\\minietic\\eticaretapi\\infrastructure\\eticaretapi.persistence\\migrations\\20260116155524_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}|Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj|solutionrelative:infrastructure\\eticaretapi.persistence\\migrations\\20260116155524_mig_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VM_Update_Product.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Update_Product.cs",
+              "RelativeDocumentMoniker": "Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Update_Product.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Update_Product.cs",
+              "RelativeToolTip": "Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Update_Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:55:52.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VM_Create_Product.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Create_Product.cs",
+              "RelativeDocumentMoniker": "Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Create_Product.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Create_Product.cs",
+              "RelativeToolTip": "Core\\ETicaretAPI.Application\\ViewModels\\Products\\VM_Create_Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T11:46:47.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Presentation\\ETicaretAPI.API\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\ETicaretAPI.API\\Program.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Presentation\\ETicaretAPI.API\\Program.cs",
+              "RelativeToolTip": "Presentation\\ETicaretAPI.API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:30:45.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260116155524_mig_1.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155524_mig_1.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155524_mig_1.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155524_mig_1.cs",
+              "RelativeToolTip": "Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155524_mig_1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:55:24.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260116155329_mig_3.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155329_mig_3.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155329_mig_3.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155329_mig_3.cs",
+              "RelativeToolTip": "Infrastructure\\ETicaretAPI.Persistence\\Migrations\\20260116155329_mig_3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:53:29.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\EticaretAPI\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Core\\EticaretAPI\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\EticaretAPI\\Entities\\Order.cs",
+              "RelativeToolTip": "Core\\EticaretAPI\\Entities\\Order.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:52:20.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ETicaretAPIDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Contexts\\ETicaretAPIDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ETicaretAPI.Persistence\\Contexts\\ETicaretAPIDbContext.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Contexts\\ETicaretAPIDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\ETicaretAPI.Persistence\\Contexts\\ETicaretAPIDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:27:58.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ETicaretAPI.Persistence.csproj",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj",
+              "RelativeToolTip": "Infrastructure\\ETicaretAPI.Persistence\\ETicaretAPI.Persistence.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T14:52:55.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\EticaretAPI\\Entities\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Core\\EticaretAPI\\Entities\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\EticaretAPI\\Entities\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Core\\EticaretAPI\\Entities\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:40:35.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\EticaretAPI\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Core\\EticaretAPI\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\EticaretAPI\\Entities\\Product.cs",
+              "RelativeToolTip": "Core\\EticaretAPI\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:29:24.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Presentation\\ETicaretAPI.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Presentation\\ETicaretAPI.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Presentation\\ETicaretAPI.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Presentation\\ETicaretAPI.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwCAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T07:24:45.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Repositories\\ReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ETicaretAPI.Persistence\\Repositories\\ReadRepository.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Infrastructure\\ETicaretAPI.Persistence\\Repositories\\ReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\ETicaretAPI.Persistence\\Repositories\\ReadRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T06:39:50.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\ETicaretAPI.Application\\Repositories\\IReadRepository.cs",
+              "RelativeDocumentMoniker": "Core\\ETicaretAPI.Application\\Repositories\\IReadRepository.cs",
+              "ToolTip": "C:\\Users\\canya\\OneDrive\\Masa\u00FCst\u00FC\\MiniETic\\ETicaretAPI\\Core\\ETicaretAPI.Application\\Repositories\\IReadRepository.cs",
+              "RelativeToolTip": "Core\\ETicaretAPI.Application\\Repositories\\IReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T06:38:30.42Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

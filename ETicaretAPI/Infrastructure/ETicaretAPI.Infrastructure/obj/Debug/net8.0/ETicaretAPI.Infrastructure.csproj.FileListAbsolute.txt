@@ -1,0 +1,17 @@
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\ETicaretAPI.Infrastructure.deps.json
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\ETicaretAPI.Infrastructure.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\ETicaretAPI.Infrastructure.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\ETicaretAPI.Application.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\EticaretAPI.Domain.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\ETicaretAPI.Application.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\bin\Debug\net8.0\EticaretAPI.Domain.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.AssemblyInfo.cs
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaret.21F566A7.Up2Date
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\refint\ETicaretAPI.Infrastructure.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ETicaretAPI.Infrastructure.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Infrastructure\ETicaretAPI.Infrastructure\obj\Debug\net8.0\ref\ETicaretAPI.Infrastructure.dll

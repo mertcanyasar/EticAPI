@@ -1,0 +1,11 @@
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\bin\Debug\net8.0\EticaretAPI.Domain.deps.json
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\bin\Debug\net8.0\EticaretAPI.Domain.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\bin\Debug\net8.0\EticaretAPI.Domain.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\EticaretAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\EticaretAPI.Domain.AssemblyInfoInputs.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\EticaretAPI.Domain.AssemblyInfo.cs
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\EticaretAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\EticaretAPI.Domain.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\refint\EticaretAPI.Domain.dll
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\EticaretAPI.Domain.pdb
+C:\Users\canya\OneDrive\Masaüstü\MiniETic\ETicaretAPI\Core\EticaretAPI\obj\Debug\net8.0\ref\EticaretAPI.Domain.dll

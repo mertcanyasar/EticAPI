@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EticaretAPI.Domain", "Core\EticaretAPI\EticaretAPI.Domain.csproj", "{EE7CAB20-00EC-4BF9-9A56-5638EF089432}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETicaretAPI.Application", "Core\ETicaretAPI.Application\ETicaretAPI.Application.csproj", "{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{87F0CA5C-CC41-49AC-9BF8-B7343D0906E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETicaretAPI.Infrastructure", "Infrastructure\ETicaretAPI.Infrastructure\ETicaretAPI.Infrastructure.csproj", "{EE171862-8102-4753-8908-D7B6D0088A28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETicaretAPI.Persistence", "Infrastructure\ETicaretAPI.Persistence\ETicaretAPI.Persistence.csproj", "{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{E2EE7F09-460B-43DD-9D88-C5F285415276}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ETicaretAPI.API", "Presentation\ETicaretAPI.API\ETicaretAPI.API.csproj", "{C505757B-EC51-4B3A-B925-96ED292B81FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE7CAB20-00EC-4BF9-9A56-5638EF089432}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE7CAB20-00EC-4BF9-9A56-5638EF089432}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE7CAB20-00EC-4BF9-9A56-5638EF089432}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE7CAB20-00EC-4BF9-9A56-5638EF089432}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A486D4-F3EB-43F8-98D0-60FA0E784D24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE171862-8102-4753-8908-D7B6D0088A28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE171862-8102-4753-8908-D7B6D0088A28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE171862-8102-4753-8908-D7B6D0088A28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE171862-8102-4753-8908-D7B6D0088A28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1AB4544-460E-4E9B-BBBC-C2447C8CA651}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C505757B-EC51-4B3A-B925-96ED292B81FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C505757B-EC51-4B3A-B925-96ED292B81FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C505757B-EC51-4B3A-B925-96ED292B81FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C505757B-EC51-4B3A-B925-96ED292B81FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EE7CAB20-00EC-4BF9-9A56-5638EF089432} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A3A486D4-F3EB-43F8-98D0-60FA0E784D24} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EE171862-8102-4753-8908-D7B6D0088A28} = {87F0CA5C-CC41-49AC-9BF8-B7343D0906E6}
+		{A1AB4544-460E-4E9B-BBBC-C2447C8CA651} = {87F0CA5C-CC41-49AC-9BF8-B7343D0906E6}
+		{C505757B-EC51-4B3A-B925-96ED292B81FF} = {E2EE7F09-460B-43DD-9D88-C5F285415276}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3B08279-A5F6-437C-82E8-FF7EABC1B466}
+	EndGlobalSection
+EndGlobal
